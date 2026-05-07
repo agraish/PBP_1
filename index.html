@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV Mahasiswi - Ilmu Komputer</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f4f8;
+      margin: 0;
+      padding: 0;
+      color: #333;
+    }
+
+    .container {
+      width: 80%;
+      max-width: 1000px;
+      margin: 30px auto;
+      background-color: white;
+      display: flex;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    aside {
+      width: 35%;
+      background-color: #1f2937;
+      color: white;
+      padding: 25px;
+    }
+
+    main {
+      width: 65%;
+      padding: 25px;
+    }
+
+    .profile {
+      text-align: center;
+      margin-bottom: 25px;
+    }
+
+    .profile img {
+      width: 130px;
+      height: 130px;
+      border-radius: 50%;
+      border: 4px solid white;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      color: #1f2937;
+      margin-bottom: 5px;
+    }
+
+    aside h2 {
+      border-bottom: 2px solid white;
+      padding-bottom: 5px;
+      margin-top: 25px;
+    }
+
+    main h2 {
+      color: #1f2937;
+      border-bottom: 2px solid #1f2937;
+      padding-bottom: 5px;
+      margin-top: 25px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .date {
+      color: #666;
+      font-size: 14px;
+    }
+
+    button {
+      background-color: #2563eb;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      margin-top: 10px;
+      margin-right: 8px;
+    }
+
+    button:hover {
+      background-color: #1d4ed8;
+    }
+
+    .dark-mode {
+      background-color: #111827;
+      color: #f9fafb;
+    }
+
+    .dark-mode .container {
+      background-color: #1f2937;
+    }
+
+    .dark-mode main h1,
+    .dark-mode main h2 {
+      color: #f9fafb;
+      border-bottom-color: #f9fafb;
+    }
+
+    .dark-mode .date {
+      color: #d1d5db;
+    }
+
+    @media screen and (max-width: 768px) {
+      .container {
+        width: 95%;
+        flex-direction: column;
+      }
+
+      aside,
+      main {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="container">
+    <aside>
+      <section class="profile">
+        <img src="https://via.placeholder.com/150" alt="Foto Profil">
+        <h2>Kaltsum A. Mahbubah</h2>
+        <p>Mahasiswi Ilmu Komputer</p>
+      </section>
+
+      <section>
+        <h2>Kontak</h2>
+        <p>Email: agraishbiwa@gmail.com</p>
+        <p>Telepon: 081244709627</p>
+        <p>Alamat: Kendari, Sulawesi Tenggara</p>
+        <p>GitHub: github.com/agraish</p>
+      </section>
+
+      <section>
+        <h2>Keahlian</h2>
+        <ul>
+          <li>HTML Dasar</li>
+          <li>CSS Dasar</li>
+          <li>JavaScript Dasar</li>
+          <li>Microsoft Office</li>
+          <li>Problem Solving</li>
+          <li>Kerja Sama Tim</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Bahasa</h2>
+        <ul>
+          <li>Bahasa Indonesia</li>
+          <li>Bahasa Inggris Dasar</li>
+        </ul>
+      </section>
+    </aside>
+
+    <main>
+      <header>
+        <h1>Curriculum Vitae</h1>
+        <p>
+          Saya adalah mahasiswi Program Studi Ilmu Komputer, Fakultas Matematika
+          dan Ilmu Pengetahuan Alam, Universitas Halu Oleo angkatan 2024.
+          Saya memiliki minat dalam bidang teknologi, pemrograman, dan
+          pengembangan website. Saya cuma sekedar minat tapi tidak memiki keahlian dalam hal itu 
+        </p>
+
+        <button onclick="ubahTema()">biru teknologi terang sedikit gelap</button>
+        <button onclick="tampilkanKontak()">Tampilkan Kontak</button>
+      </header>
+
+      <section>
+        <h2>Profil Singkat</h2>
+        <p>
+          Saya merupakan mahasiswi yang sedang belajar dasar-dasar pemrograman web
+          menggunakan HTML, CSS, dan JavaScript. Saya memiliki semangat belajar
+          yang tinggi, bertanggung jawab, dan ingin terus mengembangkan kemampuan
+          di bidang teknologi informasi.
+        </p>
+      </section>
+
+      <section>
+        <h2>Pendidikan</h2>
+
+        <article>
+          <h3>Universitas Halu Oleo</h3>
+          <p class="date">2024 - Sekarang</p>
+          <p>Program Studi: Ilmu Komputer</p>
+          <p>Fakultas: FMIPA</p>
+        </article>
+
+        <article>
+          <h3>MAN 1 BAUBAU</h3>
+          <p class="date">2021 - 2024</p>
+          <p>Jurusan: IPA</p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Pengalaman</h2>
+
+        <article>
+          <h3>Proyek Website CV Pribadi</h3>
+          <p class="date">2025</p>
+          <p>
+            Membuat halaman CV pribadi menggunakan HTML untuk struktur halaman,
+            CSS untuk tampilan dan layout, serta JavaScript untuk interaksi
+            seperti mengubah tema dan menampilkan kontak.
+          </p>
+        </article>
+
+        <article>
+          <h3>Kegiatan Akademik</h3>
+          <p class="date">2024 - Sekarang</p>
+          <p>
+            Mengikuti kegiatan perkuliahan di Program Studi Ilmu Komputer
+            Universitas Halu Oleo dan mempelajari dasar-dasar teknologi,
+            logika pemrograman, serta pengembangan web.
+          </p>
+        </article>
+      </section>
+
+      <section>
+        <h2>Portofolio</h2>
+        <ul>
+          <li>Website CV Pribadi menggunakan HTML, CSS, dan JavaScript</li>
+          <li>Latihan membuat halaman web sederhana</li>
+          <li>Latihan dasar pemrograman</li>
+        </ul>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    function ubahTema() {
+      document.body.classList.toggle("dark-mode");
+    }
+
+    function tampilkanKontak() {
+      alert("Hubungi saya melalui email: emailkamu@gmail.com");
+    }
+  </script>
+</body>
+</html>
