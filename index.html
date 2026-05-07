@@ -3,113 +3,242 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CV Mahasiswi - Ilmu Komputer</title>
+  <title>CV Kaltsum A. Mahbubah</title>
 
   <style>
+    * {
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
     body {
-      font-family: Arial, sans-serif;
-      background-color: #f2f4f8;
       margin: 0;
-      padding: 0;
-      color: #333;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background:
+        radial-gradient(circle at top left, #fbcfe8, transparent 30%),
+        radial-gradient(circle at bottom right, #c4b5fd, transparent 35%),
+        linear-gradient(135deg, #0f172a, #312e81, #701a75);
+      color: #1f2937;
     }
 
     .container {
-      width: 80%;
-      max-width: 1000px;
-      margin: 30px auto;
-      background-color: white;
-      display: flex;
-      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
-      border-radius: 12px;
+      width: 92%;
+      max-width: 1120px;
+      margin: 35px auto;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 28px;
       overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.30);
+    }
+
+    header {
+      position: relative;
+      text-align: center;
+      color: white;
+      padding: 55px 25px;
+      background:
+        linear-gradient(rgba(15, 23, 42, 0.35), rgba(88, 28, 135, 0.45)),
+        linear-gradient(135deg, #ec4899, #8b5cf6, #2563eb);
+    }
+
+    .badge {
+      display: inline-block;
+      background-color: rgba(255, 255, 255, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+
+    .profile-photo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 6px solid white;
+      box-shadow: 0 10px 25px rgba(0, 0, 0, 0.28);
+      margin-bottom: 15px;
+      background-color: white;
+    }
+
+    header h1 {
+      margin: 10px 0 6px;
+      font-size: 38px;
+      letter-spacing: 0.5px;
+    }
+
+    header p {
+      margin: 6px 0;
+      font-size: 16px;
+    }
+
+    nav {
+      background-color: #111827;
+      text-align: center;
+      padding: 14px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: 600;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #f9a8d4;
+    }
+
+    .content {
+      display: grid;
+      grid-template-columns: 1fr 2fr;
+      gap: 26px;
+      padding: 32px;
     }
 
     aside {
-      width: 35%;
-      background-color: #1f2937;
-      color: white;
+      background: linear-gradient(180deg, #fdf2f8, #eef2ff);
       padding: 25px;
+      border-radius: 22px;
+      border: 1px solid #e9d5ff;
     }
 
     main {
-      width: 65%;
-      padding: 25px;
+      padding: 4px;
     }
 
-    .profile {
-      text-align: center;
-      margin-bottom: 25px;
+    section {
+      margin-bottom: 26px;
     }
 
-    .profile img {
-      width: 130px;
-      height: 130px;
-      border-radius: 50%;
-      border: 4px solid white;
-      object-fit: cover;
-      margin-bottom: 10px;
+    h2 {
+      color: #7e22ce;
+      border-bottom: 3px solid #ec4899;
+      padding-bottom: 8px;
+      margin-bottom: 15px;
     }
 
-    h1 {
-      color: #1f2937;
-      margin-bottom: 5px;
-    }
-
-    aside h2 {
-      border-bottom: 2px solid white;
-      padding-bottom: 5px;
-      margin-top: 25px;
-    }
-
-    main h2 {
-      color: #1f2937;
-      border-bottom: 2px solid #1f2937;
-      padding-bottom: 5px;
-      margin-top: 25px;
+    h3 {
+      color: #111827;
+      margin-bottom: 6px;
     }
 
     ul {
-      padding-left: 20px;
+      padding-left: 22px;
     }
 
     li {
       margin-bottom: 8px;
     }
 
+    .info-box {
+      background-color: white;
+      padding: 18px;
+      border-radius: 18px;
+      margin-bottom: 15px;
+      border-left: 6px solid #ec4899;
+      box-shadow: 0 8px 18px rgba(124, 58, 237, 0.10);
+    }
+
     .date {
-      color: #666;
+      color: #6b7280;
       font-size: 14px;
+      margin-top: 0;
+    }
+
+    .cat-card {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      background:
+        linear-gradient(135deg, #fff7ed, #fce7f3, #ede9fe);
+      padding: 20px;
+      border-radius: 22px;
+      border: 2px solid #f9a8d4;
+      box-shadow: 0 10px 20px rgba(236, 72, 153, 0.15);
+    }
+
+    .cat-photo {
+      width: 135px;
+      height: 135px;
+      object-fit: cover;
+      border-radius: 22px;
+      border: 5px solid white;
+      box-shadow: 0 8px 18px rgba(0, 0, 0, 0.18);
+      background-color: white;
+    }
+
+    .cat-card h3 {
+      color: #9d174d;
+      margin-top: 0;
     }
 
     button {
-      background-color: #2563eb;
+      background: linear-gradient(135deg, #ec4899, #8b5cf6);
       color: white;
       border: none;
-      padding: 10px 15px;
-      border-radius: 8px;
+      padding: 11px 17px;
+      border-radius: 999px;
       cursor: pointer;
-      margin-top: 10px;
-      margin-right: 8px;
+      margin: 8px 5px 0 0;
+      font-weight: bold;
+      box-shadow: 0 8px 16px rgba(139, 92, 246, 0.25);
     }
 
     button:hover {
-      background-color: #1d4ed8;
+      transform: translateY(-2px);
+      opacity: 0.92;
+    }
+
+    footer {
+      background-color: #111827;
+      color: white;
+      text-align: center;
+      padding: 18px;
+      font-size: 14px;
     }
 
     .dark-mode {
+      background:
+        radial-gradient(circle at top left, #581c87, transparent 30%),
+        radial-gradient(circle at bottom right, #831843, transparent 35%),
+        #020617;
+    }
+
+    .dark-mode .container {
       background-color: #111827;
       color: #f9fafb;
     }
 
-    .dark-mode .container {
-      background-color: #1f2937;
+    .dark-mode aside {
+      background: linear-gradient(180deg, #1e1b4b, #312e81);
+      border-color: #7c3aed;
     }
 
-    .dark-mode main h1,
-    .dark-mode main h2 {
+    .dark-mode .info-box {
+      background-color: #1f2937;
       color: #f9fafb;
-      border-bottom-color: #f9fafb;
+    }
+
+    .dark-mode h2 {
+      color: #f9a8d4;
+      border-bottom-color: #c084fc;
+    }
+
+    .dark-mode h3 {
+      color: #ddd6fe;
+    }
+
+    .dark-mode .cat-card {
+      background: linear-gradient(135deg, #3b0764, #831843, #1e1b4b);
+      color: white;
+      border-color: #f9a8d4;
+    }
+
+    .dark-mode .cat-card h3 {
+      color: #fbcfe8;
     }
 
     .dark-mode .date {
@@ -117,14 +246,23 @@
     }
 
     @media screen and (max-width: 768px) {
-      .container {
-        width: 95%;
-        flex-direction: column;
+      .content {
+        grid-template-columns: 1fr;
+        padding: 22px;
       }
 
-      aside,
-      main {
-        width: 100%;
+      header h1 {
+        font-size: 30px;
+      }
+
+      .cat-card {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      nav a {
+        display: inline-block;
+        margin: 6px;
       }
     }
   </style>
@@ -132,116 +270,143 @@
 
 <body>
   <div class="container">
-    <aside>
-      <section class="profile">
-        <img src="https://via.placeholder.com/150" alt="Foto Profil">
-        <h2>Kaltsum A. Mahbubah</h2>
-        <p>Mahasiswi Ilmu Komputer</p>
-      </section>
 
-      <section>
-        <h2>Kontak</h2>
-        <p>Email: agraishbiwa@gmail.com</p>
-        <p>Telepon: 081244709627</p>
-        <p>Alamat: Kendari, Sulawesi Tenggara</p>
-        <p>GitHub: github.com/agraish</p>
-      </section>
+    <header>
+      <span class="badge">CV Mahasiswi Ilmu Komputer</span>
+      <br>
+      <img src="profil.jpg" alt="Foto Profil Kaltsum" class="profile-photo">
+      <h1>Kaltsum A. Mahbubah</h1>
+      <p>Mahasiswi Program Studi Ilmu Komputer</p>
+      <p>FMIPA - Universitas Halu Oleo | Angkatan 2024</p>
 
-      <section>
-        <h2>Keahlian</h2>
-        <ul>
-          <li>HTML Dasar</li>
-          <li>CSS Dasar</li>
-          <li>JavaScript Dasar</li>
-          <li>Microsoft Office</li>
-          <li>Problem Solving</li>
-          <li>Kerja Sama Tim</li>
-        </ul>
-      </section>
+      <button onclick="ubahTema()">Mode Gelap / Terang</button>
+      <button onclick="tampilkanKontak()">Tampilkan Kontak</button>
+    </header>
 
-      <section>
-        <h2>Bahasa</h2>
-        <ul>
-          <li>Bahasa Indonesia</li>
-          <li>Bahasa Inggris Dasar</li>
-        </ul>
-      </section>
-    </aside>
+    <nav>
+      <a href="#profil">Profil</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#kucing">Kucing Saya</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
 
-    <main>
-      <header>
-        <h1>Curriculum Vitae</h1>
-        <p>
-          Saya adalah mahasiswi Program Studi Ilmu Komputer, Fakultas Matematika
-          dan Ilmu Pengetahuan Alam, Universitas Halu Oleo angkatan 2024.
-          Saya memiliki minat dalam bidang teknologi, pemrograman, dan
-          pengembangan website. Saya cuma sekedar minat tapi tidak memiki keahlian dalam hal itu 
-        </p>
+    <div class="content">
+      <aside>
+        <section id="kontak">
+          <h2>Kontak</h2>
+          <p><strong>Email:</strong> agraishbiwa@gmail.com</p>
+          <p><strong>Alamat:</strong> Kendari, Sulawesi Tenggara</p>
+          <p><strong>GitHub:</strong> github.com/agraish-x7</p>
+        </section>
 
-        <button onclick="ubahTema()">biru teknologi terang sedikit gelap</button>
-        <button onclick="tampilkanKontak()">Tampilkan Kontak</button>
-      </header>
+        <section id="keahlian">
+          <h2>Keahlian</h2>
+          <ul>
+            <li>HTML Dasar</li>
+            <li>CSS Dasar</li>
+            <li>JavaScript Dasar</li>
+            <li>Problem Solving</li>
+            <li>Microsoft Office</li>
+            <li>Kerja Sama Tim</li>
+          </ul>
+        </section>
 
-      <section>
-        <h2>Profil Singkat</h2>
-        <p>
-          Saya merupakan mahasiswi yang sedang belajar dasar-dasar pemrograman web
-          menggunakan HTML, CSS, dan JavaScript. Saya memiliki semangat belajar
-          yang tinggi, bertanggung jawab, dan ingin terus mengembangkan kemampuan
-          di bidang teknologi informasi.
-        </p>
-      </section>
+        <section>
+          <h2>Bahasa</h2>
+          <ul>
+            <li>Bahasa Indonesia - Aktif</li>
+            <li>Bahasa Inggris - Dasar</li>
+          </ul>
+        </section>
+      </aside>
 
-      <section>
-        <h2>Pendidikan</h2>
+      <main>
+        <section id="profil">
+          <h2>Profil Singkat</h2>
+          <div class="info-box">
+            <p>
+              Saya adalah mahasisia Program Studi Ilmu Komputer, Fakultas Matematika
+              dan Ilmu Pengetahuan Alam, Universitas Halu Oleo angkatan 2024.
+              Saya memiliki minat dalam bidang teknologi, pemrograman, dan
+              pengembangan website, tetapi saya belum mahir.
+            </p>
+          </div>
+        </section>
 
-        <article>
-          <h3>Universitas Halu Oleo</h3>
-          <p class="date">2024 - Sekarang</p>
-          <p>Program Studi: Ilmu Komputer</p>
-          <p>Fakultas: FMIPA</p>
-        </article>
+        <section id="pendidikan">
+          <h2>Pendidikan</h2>
 
-        <article>
-          <h3>MAN 1 BAUBAU</h3>
-          <p class="date">2021 - 2024</p>
-          <p>Jurusan: IPA</p>
-        </article>
-      </section>
+          <article class="info-box">
+            <h3>Universitas Halu Oleo</h3>
+            <p class="date">2024 - Sekarang</p>
+            <p>Program Studi: Ilmu Komputer</p>
+            <p>Fakultas: FMIPA</p>
+          </article>
 
-      <section>
-        <h2>Pengalaman</h2>
+          <article class="info-box">
+            <h3>MAN 1 BAUBAUl</h3>
+            <p class="date">2021 - 2024</p>
+            <p>Jurusan: IPA</p>
+          </article>
+        </section>
 
-        <article>
-          <h3>Proyek Website CV Pribadi</h3>
-          <p class="date">2025</p>
-          <p>
-            Membuat halaman CV pribadi menggunakan HTML untuk struktur halaman,
-            CSS untuk tampilan dan layout, serta JavaScript untuk interaksi
-            seperti mengubah tema dan menampilkan kontak.
-          </p>
-        </article>
+        <section>
+          <h2>Pengalaman</h2>
 
-        <article>
-          <h3>Kegiatan Akademik</h3>
-          <p class="date">2024 - Sekarang</p>
-          <p>
-            Mengikuti kegiatan perkuliahan di Program Studi Ilmu Komputer
-            Universitas Halu Oleo dan mempelajari dasar-dasar teknologi,
-            logika pemrograman, serta pengembangan web.
-          </p>
-        </article>
-      </section>
+          <article class="info-box">
+            <h3>Proyek Website CV Pribadi</h3>
+            <p class="date">2025</p>
+            <p>
+              Membuat halaman CV pribadi menggunakan HTML, CSS, dan JavaScript.
+              HTML digunakan untuk struktur halaman, CSS digunakan untuk layout dan
+              tampilan, sedangkan JavaScript digunakan untuk interaksi seperti
+              mode gelap dan tombol kontak.
+            </p>
+          </article>
 
-      <section>
-        <h2>Portofolio</h2>
-        <ul>
-          <li>Website CV Pribadi menggunakan HTML, CSS, dan JavaScript</li>
-          <li>Latihan membuat halaman web sederhana</li>
-          <li>Latihan dasar pemrograman</li>
-        </ul>
-      </section>
-    </main>
+          <article class="info-box">
+            <h3>Kegiatan Akademik</h3>
+            <p class="date">2024 - Sekarang</p>
+            <p>
+              Mengikuti kegiatan perkuliahan di Program Studi Ilmu Komputer
+              Universitas Halu Oleo serta mempelajari dasar-dasar teknologi,
+              logika pemrograman, dan pengembangan web.
+            </p>
+          </article>
+        </section>
+
+        <section id="kucing">
+          <h2>Kucing Saya</h2>
+
+          <div class="cat-card">
+            <img src="kucing.jpg" alt="Foto Kucing Calico" class="cat-photo">
+
+            <div>
+              <h3>Nama Kucing: Kayrasha Navreel El-Maryam</h3>
+              <p>
+                Kayrasha Navreel El-Maryam adalah kucing peliharaan saya yang lucu dan menggemaskan walaupun hitam.
+                Kehadirannya membuat suasana kost menjadi lebih menyenangkan walaupun bau dengan taik.
+              </p>
+              <button onclick="sapaKucing()">hawooo kay! meoww 🐱</button>
+            </div>
+          </div>
+        </section>
+
+        <section>
+          <h2>Portofolio</h2>
+          <ul>
+            <li>Website CV pribadi menggunakan HTML, CSS, dan JavaScript</li>
+            <li>Latihan membuat halaman web sederhana</li>
+            <li>Latihan dasar pemrograman</li>
+          </ul>
+        </section>
+      </main>
+    </div>
+
+    <footer>
+      <p>&copy; 2026 Kaltsum A. Mahbubah | CV GitHub Pages</p>
+    </footer>
   </div>
 
   <script>
@@ -250,7 +415,11 @@
     }
 
     function tampilkanKontak() {
-      alert("Hubungi saya melalui email: emailkamu@gmail.com");
+      alert("Hubungi saya melalui email: agraishbiwa@gmail.com");
+    }
+
+    function sapaKucing() {
+      alert("Halo, aku Calico! Meowww 🐱");
     }
   </script>
 </body>
